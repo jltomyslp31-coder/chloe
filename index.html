@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pour Chloé ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff4d88,#ff99bb);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+h1{
+font-size:3rem;
+}
+
+p{
+font-size:1.2rem;
+max-width:700px;
+line-height:1.8;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+}
+
+#surprise{
+display:none;
+margin-top:30px;
+}
+
+.heart{
+position:fixed;
+top:-10px;
+font-size:20px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<section>
+<h1>❤️ Pour Chloé ❤️</h1>
+
+<p>
+Si tu lis ça, c'est que tu as trouvé mon petit QR code 😏
+</p>
+
+<p>
+Continue à descendre...
+</p>
+</section>
+
+<section>
+<h1>💌 Un message d'Eduardo 💌</h1>
+
+<p>
+Chloé,
+</p>
+
+<p>
+Je voulais te rappeler à quel point tu es importante pour moi.
+</p>
+
+<p>
+Tu es exceptionnelle.
+</p>
+
+<p>
+Et même quand je fais des erreurs,
+je tiens énormément à toi.
+</p>
+
+<p>
+Je suis désolé pour les moments où je n'ai pas été à la hauteur.
+</p>
+
+<p>
+Je veux simplement continuer à avancer avec toi ❤️
+</p>
+</section>
+
+<section>
+
+<h1>🔬 Analyse scientifique de Chloé 🔬</h1>
+
+<p>Beauté : 100% ✅</p>
+<p>Gentillesse : 100% ✅</p>
+<p>Humour : 100% ✅</p>
+<p>Patience avec Eduardo : 9999% ✅</p>
+
+<button onclick="showResult()">
+Voir le résultat final
+</button>
+
+<div id="surprise">
+
+<h1>🏆 Résultat 🏆</h1>
+
+<p>
+Après une analyse approfondie...
+</p>
+
+<h2>
+Chloé est officiellement incroyable ❤️
+</h2>
+
+<p>
+Et Eduardo a énormément de chance ❤️
+</p>
+
+<h1>Je t'aime ❤️</h1>
+
+</div>
+
+</section>
+
+<script>
+
+function showResult(){
+document.getElementById('surprise').style.display='block';
+}
+
+for(let i=0;i<40;i++){
+
+let heart=document.createElement('div');
+
+heart.className='heart';
+
+heart.innerHTML='❤️';
+
+heart.style.left=Math.random()*100+'vw';
+
+heart.style.animationDuration=(3+Math.random()*5)+'s';
+
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
